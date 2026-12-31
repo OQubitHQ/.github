@@ -9,7 +9,7 @@
 </p>
 <p align="center">
   <a href="https://github.com/OQubitHQ/OQubit">
-  <img src="https://img.shields.io/github/stars/OQubitHQ/OQubit?style=flat-square&logo=github&label=Stars" alt="GitHub Stars" />
+  <img src="https://img.shields.io/github/stars/OQubitHQ/OQubit?style=flat-square&logo=github&label=Stars" alt="Star Count repo" />
 </a>
   <a href="https://pypi.org/project/oqubit/">
     <img src="https://img.shields.io/pypi/v/oqubit?style=flat-square&color=2678C8" />
