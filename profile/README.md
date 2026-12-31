@@ -1,17 +1,16 @@
 # OQubit
 
 <p align="center">
-  <img src="oqubit.svg" width="100%" />
+  <img src="oqubit.svg" width="90%" />
 </p>
 
 <p align="center">
   <strong>An open-source quantum computing framework built on a native C core with a Python interface.</strong>
 </p>
-
 <p align="center">
   <a href="https://github.com/OQubitHQ/OQubit">
-    <img src="https://img.shields.io/github/stars/OQubitHQ/OQubit?style=flat-square&color=2678C8" />
-  </a>
+  <img src="https://img.shields.io/github/stars/OQubitHQ/OQubit?style=flat-square&logo=github&label=Stars" alt="GitHub Stars" />
+</a>
   <a href="https://pypi.org/project/oqubit/">
     <img src="https://img.shields.io/pypi/v/oqubit?style=flat-square&color=2678C8" />
   </a>
